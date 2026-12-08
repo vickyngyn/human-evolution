@@ -442,3 +442,21 @@ footer p {
     }
 
 }
+
+/* IMAGE CREDITS */
+
+#references h3 {
+    font-size: 24px;
+    color: var(--brown);
+    margin-top: 35px;
+}
+
+#references ul.reference-list li {
+    font-size: 13px;
+    padding: 12px 10px;
+}
+
+#references ul.reference-list {
+    list-style-type: none;
+    padding: 15px 25px;
+}
