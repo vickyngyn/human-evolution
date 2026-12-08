@@ -532,3 +532,87 @@ figcaption {
         max-height: 300px;
     }
 }
+/* FIX CARD LAYOUT */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.card {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* FIX FOSSIL IMAGES */
+
+.photo-card {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #e8ddcb;
+    padding: 15px;
+    display: block;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.card-content p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* FIX LARGE FEATURE IMAGES */
+
+.feature-image {
+    width: 100%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.feature-image img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 280px;
+    }
+}
